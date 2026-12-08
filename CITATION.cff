@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: Triarche
+version: 0.1.0
+date-released: 2026-12-08
+authors:
+  - family-names: Kowalski
+    given-names: Bob
+    affiliation: Independent Researcher
+license: GPL-2.0
+repository-code: https://github.com/bk3philo-ai/triarche
+url: https://github.com/bk3philo-ai/triarche
+abstract: >-
+  Triarche — the Tripartite Architecture for AGI as a minimal executable
+  system: AI-1 Cognitive Stream Generator, AI-2 Metacognitive Memory and
+  Insight Engine, and AI-3 Executive Cognitive Controller deciding by
+  the Volitional Index, with a simulated trader as the flagship
+  demonstration of decision stability.
+references:
+  - type: article
+    title: "How To Build an AGI: the tripartite architecture"
+    authors:
+      - family-names: Kowalski
+        given-names: Bob
+    year: 2026
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6194698
+  - type: article
+    title: "Tripartite Architecture in the Age of Sentient Machines"
+    authors:
+      - family-names: Kowalski
+        given-names: Bob
+    year: 2026
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6651379
+  - type: article
+    title: "The Volitional Index: A Probabilistic Framework for Decision-making in Tripartite Systems"
+    authors:
+      - family-names: Kowalski
+        given-names: Bob
+    year: 2026
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7248922
